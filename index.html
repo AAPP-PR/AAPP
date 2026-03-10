@@ -1,0 +1,508 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AAPP Associação dos Artesãos de Pontal do Paraná</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-aapp.png">
+  <link rel="shortcut icon" href="assets/favicon-aapp.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon-aapp.png">
+  <meta name="description" content="Site oficial da AAPP Associação dos Artesãos de Pontal do Paraná. Conheça nossa história, coletivos e pontos de atuação em Praia de Leste, Santa Terezinha e Shangri-la.">
+  <link rel="canonical" href="https://exemplo.org/aapp/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="AAPP Associação dos Artesãos de Pontal do Paraná">
+  <meta property="og:description" content="Artesanato local, identidade caiçara e comunidade.">
+  <meta property="og:url" content="https://exemplo.org/aapp/">
+  <meta property="og:image" content="assets/og-placeholder.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AAPP Associação dos Artesãos de Pontal do Paraná">
+  <meta name="twitter:description" content="Artesanato local, identidade caiçara e comunidade.">
+  <meta name="twitter:image" content="assets/og-placeholder.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "AAPP Associação dos Artesãos de Pontal do Paraná",
+    "taxID": "02.597.008/0001-02",
+    "foundingDate": "1997-09-28",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Siri, 749, Balneário Shangri-la",
+      "addressLocality": "Pontal do Paraná",
+      "addressRegion": "PR",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+  <header class="topo" id="topo">
+    <div class="container nav-wrap">
+      <a class="marca" href="#inicio" aria-label="Ir para início">
+        <img src="assets/logo-aapp.png" width="56" height="56" alt="Logo da AAPP">
+        <span>AAPP</span>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="site-nav" aria-label="Menu principal">
+        <div id="menu-backdrop" class="menu-backdrop" aria-hidden="true"></div>
+        <div class="menu-painel" role="dialog" aria-modal="true" aria-label="Menu principal">
+          <div class="menu-painel-topo">
+            <div class="menu-painel-marca" aria-hidden="true">
+              <img src="assets/logo-aapp.png" width="28" height="28" alt="">
+              <span>Menu</span>
+            </div>
+            <button id="menu-close" class="menu-close" type="button" aria-label="Fechar menu">×</button>
+          </div>
+
+          <div class="menu-grupo">
+            <p class="menu-grupo-titulo">Navegação</p>
+            <ul class="menu" id="menu-principal">
+              <li><a href="#inicio" data-link>Início</a></li>
+              <li><a href="#quem-somos" data-link>Quem somos</a></li>
+              <li><a href="#historia" data-link>História</a></li>
+              <li><a href="#onde-estamos" data-link>Onde estamos</a></li>
+              <li><a href="#galeria" data-link>Galeria</a></li>
+              <li><a href="#contato" data-link>Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="menu-grupo menu-grupo-acoes">
+            <p class="menu-grupo-titulo">Ações</p>
+            <ul class="menu-acoes">
+              <li>
+                <button id="menu-a11y" class="menu-acao-btn" type="button" aria-haspopup="dialog" aria-controls="a11y-dialog">
+                  Painel de acessibilidade
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <button id="toggle-a11y" class="btn btn-secundario" type="button" aria-haspopup="dialog" aria-controls="a11y-dialog">
+        Acessibilidade
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero secao" id="inicio" aria-labelledby="titulo-principal">
+      <div class="container hero-grid">
+        <div class="hero-conteudo">
+          <p class="selo">Desde 28 de setembro de 1997, em Pontal do Paraná</p>
+          <div class="hero-titulo-wrap">
+            <img class="hero-logo-mobile" src="assets/logo-aapp.png" alt="Logo da AAPP">
+            <h1 id="titulo-principal">AAPP Associação dos Artesãos de Pontal do Paraná</h1>
+          </div>
+          <p class="subtitulo">Artesanato local, identidade caiçara e comunidade.</p>
+
+          <ul class="credibilidade" aria-label="Informações institucionais">
+            <li>Fundada em 28/09/1997</li>
+            <li>Coletivos: Praia de Leste, Santa Terezinha e Shangri-la</li>
+            <li>CNPJ: 02.597.008/0001-02</li>
+          </ul>
+
+          <div class="acoes">
+            <a class="btn" href="#quem-somos">Conheça a AAPP</a>
+            <a class="btn btn-secundario" href="#onde-estamos">Onde estamos</a>
+            <a class="link-acao" href="#galeria">Ver Galeria</a>
+          </div>
+        </div>
+
+        <div class="hero-mosaico" aria-label="Fotos dos coletivos e artesanato local">
+          <figure class="mosaico-item mosaico-a">
+            <img src="assets/fotos/bancas-praialeste.jpeg" alt="Quiosques do coletivo na Praia de Leste" loading="lazy" decoding="async" width="720" height="480">
+          </figure>
+          <figure class="mosaico-item mosaico-b">
+            <img src="assets/fotos/filtros-sonhos.jpeg" alt="Artesanato em destaque com filtros dos sonhos" loading="lazy" decoding="async" width="720" height="480">
+          </figure>
+          <figure class="mosaico-item mosaico-c">
+            <img src="assets/fotos/bancas-santaterezinha.jpeg" alt="Quiosques do coletivo em Santa Terezinha" loading="lazy" decoding="async" width="720" height="480">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao section--sand" id="quem-somos" aria-labelledby="titulo-quem">
+      <div class="container">
+        <h2 id="titulo-quem" class="titulo-secao">Quem somos</h2>
+        <p class="texto-intro reveal">
+          A AAPP representa artesãs e artesãos de Pontal do Paraná, fortalecendo o trabalho coletivo em quiosques e pontos de exposição.
+          Nosso propósito é valorizar o feito à mão, preservar a cultura local e acolher moradores e turistas com atendimento humano, criativo e de qualidade.
+        </p>
+
+        <div class="mvv" role="list" aria-label="Missão, visão e valores">
+          <article class="card reveal" role="listitem">
+            <h3>Missão</h3>
+            <p>Promover o artesanato local com organização coletiva, identidade cultural e geração de renda.</p>
+          </article>
+          <article class="card reveal" role="listitem">
+            <h3>Visão</h3>
+            <p>Ser referência regional em associativismo artesanal e turismo de experiência em Pontal do Paraná.</p>
+          </article>
+          <article class="card reveal" role="listitem">
+            <h3>Valores</h3>
+            <p>Cooperação, respeito, autenticidade, sustentabilidade, acolhimento e compromisso com a comunidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao section--cool" id="historia" aria-labelledby="titulo-historia">
+      <div class="container">
+        <h2 id="titulo-historia" class="titulo-secao">História e liderança</h2>
+
+        <div class="historia-grid">
+          <ol class="timeline reveal" aria-label="Linha do tempo da associação">
+            <li>
+              <time datetime="1997-09-28">28/09/1997</time>
+              <p>Fundação da AAPP em Pontal do Paraná, formalizando a união de artesãs e artesãos locais.</p>
+            </li>
+            <li>
+              <time datetime="2000">Anos seguintes</time>
+              <p>Crescimento dos coletivos e fortalecimento da presença nos balneários Praia de Leste, Santa Terezinha e Shangri-la.</p>
+            </li>
+          </ol>
+
+          <article class="card presidencia reveal" aria-label="Presidência">
+            <div class="presidencia-foto-wrap" id="zenaide-wrap">
+              <img id="zenaide-foto" src="assets/fotos/zenaide.jpg" alt="Zenaide Aparecida Rodrigues, diretora da AAPP" loading="lazy" decoding="async" width="640" height="360">
+              <div class="foto-fallback" aria-hidden="true">ZR</div>
+            </div>
+
+            <div class="presidencia-conteudo">
+              <p class="cargo">Presidência</p>
+              <h3>Zenaide Aparecida Rodrigues</h3>
+              <p>Uma das fundadoras da AAPP, artesã mais antiga de Pontal do Paraná e liderança ativa na preservação do artesanato local.</p>
+              <p><strong>35 anos de experiência</strong> como artesã.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao section--sand" id="onde-estamos" aria-labelledby="titulo-onde">
+      <div class="container">
+        <h2 id="titulo-onde" class="titulo-secao">Onde estamos</h2>
+
+        <div class="locais-grid" role="list" aria-label="Locais de atuação da AAPP">
+          <article class="card local reveal" role="listitem">
+            <img src="assets/fotos/confraternização3.jpg" alt="Registro institucional na sede da AAPP" loading="lazy" decoding="async" width="640" height="360">
+            <div class="local-corpo">
+              <h3>Sede principal</h3>
+              <p>Rua Siri, nº 749, Balneário Shangri-la, Pontal do Paraná, PR</p>
+              <a class="btn btn-mapa-extra" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Rua%20Siri%20749%20Balne%C3%A1rio%20Shangri-la%20Pontal%20do%20Paran%C3%A1%20PR">
+                Ver rota
+              </a>
+            </div>
+          </article>
+
+          <article class="card local reveal" role="listitem">
+            <img src="assets/fotos/bancas-praialeste.jpeg" alt="Quiosques do coletivo na Praia de Leste" loading="lazy" decoding="async" width="640" height="360">
+            <div class="local-corpo">
+              <h3>Coletivo Praia de Leste</h3>
+              <p>Ponto de exposição e venda de peças com identidade local.</p>
+              <a class="btn btn-secundario btn-mapa-extra" target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/U1AZBoFKGNzxdEkW9">
+                Ver rota
+              </a>
+            </div>
+          </article>
+
+          <article class="card local reveal" role="listitem">
+            <img src="assets/fotos/bancas-santaterezinha.jpeg" alt="Quiosques do coletivo em Santa Terezinha" loading="lazy" decoding="async" width="640" height="360">
+            <div class="local-corpo">
+              <h3>Coletivo Santa Terezinha</h3>
+              <p>Ponto de exposição e venda de peças com identidade local.</p>
+              <a class="btn btn-secundario btn-mapa-extra" target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/sjGpQYjPgRbuFwa47">
+                Ver rota
+              </a>
+            </div>
+          </article>
+
+          <article class="card local reveal" role="listitem">
+            <img src="assets/fotos/quiosqueshangrila.webp" alt="Artesanato representando o coletivo em Shangri-la" loading="lazy" decoding="async" width="640" height="360">
+            <div class="local-corpo">
+              <h3>Coletivo Shangri-la</h3>
+              <p>Ponto de exposição e venda de peças com identidade local.</p>
+              <a class="btn btn-secundario btn-mapa-extra" target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/qzHFRdLq6yb78Sq16">
+                Ver rota
+              </a>
+            </div>
+          </article>
+
+          <article class="card local local-passatempo reveal" role="listitem" aria-label="Passatempo da AAPP">
+            <div class="local-corpo">
+              <p class="local-passatempo-icone" aria-hidden="true">🎮</p>
+              <h3>Passatempo</h3>
+              <p>Enquanto escolhe um coletivo para visitar, jogue um passatempo rápido.</p>
+              <button class="btn btn-secundario" type="button" data-memoria-open aria-label="Abrir jogo da memória da AAPP">
+                Jogar
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao section--white section-divider-top" id="galeria" aria-labelledby="titulo-galeria">
+      <div class="container">
+        <h2 id="titulo-galeria" class="titulo-secao">Galeria</h2>
+        <p class="texto-intro reveal">Registros das peças, feiras e encontros da AAPP.</p>
+        <div id="galeria-grid" class="galeria-grid reveal" role="list" aria-label="Galeria de fotos da AAPP"></div>
+      </div>
+    </section>
+
+    <section class="secao section--white" id="clima-hoje" aria-labelledby="titulo-clima-hoje">
+      <div class="container">
+        <article class="card clima-card reveal" aria-describedby="clima-atualizado">
+          <div class="clima-cabecalho">
+            <h2 id="titulo-clima-hoje" class="titulo-secao">Clima hoje em Pontal do Paraná</h2>
+            <p class="clima-subtitulo">Dados atuais com previsão diária via Open-Meteo.</p>
+          </div>
+
+          <div class="clima-conteudo">
+            <div class="clima-principal">
+              <p id="clima-status" class="clima-status" role="status" aria-live="polite">Carregando...</p>
+              <div class="clima-temp-linha">
+                <span id="clima-icone" class="clima-icone" aria-hidden="true">--</span>
+                <p id="clima-temp" class="clima-temp">-- °C</p>
+              </div>
+              <p id="clima-condicao" class="clima-condicao">--</p>
+              <p id="clima-vento" class="clima-detalhe">Vento: -- km/h (--)</p>
+              <p id="clima-chuva-agora" class="clima-detalhe">Chuva agora: -- mm</p>
+              <p id="clima-atualizado" class="clima-atualizado">Atualizado às --:--</p>
+
+              <div class="clima-acoes">
+                <button id="clima-atualizar" class="btn btn-secundario" type="button" aria-label="Atualizar dados do clima agora">
+                  Atualizar
+                </button>
+                <a
+                  class="link-acao"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href="https://www.google.com/search?q=clima+Pontal+do+Paran%C3%A1"
+                  aria-label="Ver mais detalhes do clima de Pontal do Paraná"
+                >
+                  Ver mais
+                </a>
+              </div>
+            </div>
+
+            <div class="clima-stats" role="list" aria-label="Resumo climático de hoje">
+              <article class="clima-stat" role="listitem">
+                <p class="clima-stat-label">Máxima</p>
+                <p id="clima-max" class="clima-stat-valor">-- °C</p>
+              </article>
+              <article class="clima-stat" role="listitem">
+                <p class="clima-stat-label">Mínima</p>
+                <p id="clima-min" class="clima-stat-valor">-- °C</p>
+              </article>
+              <article class="clima-stat" role="listitem">
+                <p class="clima-stat-label">Chuva do dia</p>
+                <p id="clima-chuva-dia" class="clima-stat-valor">-- mm</p>
+              </article>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao section--cool" id="contato" aria-labelledby="titulo-contato">
+      <div class="container contato-grid">
+        <article class="contato-card reveal">
+          <h2 id="titulo-contato" class="titulo-secao">Contato</h2>
+          <p><strong>Endereço:</strong> Rua Siri, nº 749, Balneário Shangri-la, Pontal do Paraná, PR</p>
+          <p><strong>CNPJ:</strong> 02.597.008/0001-02</p>
+          <p><strong>Fundação:</strong> 28 de setembro de 1997</p>
+          <p><strong>WhatsApp:</strong> (41) 99821-0038</p>
+        </article>
+        <article class="contato-card contato-acoes reveal" aria-label="Ações rápidas de contato">
+          <h3 class="titulo-secao">Onde nos encontrar</h3>
+          <a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Rua%20Siri%20749%20Balne%C3%A1rio%20Shangri-la%20Pontal%20do%20Paran%C3%A1%20PR">
+            <span aria-hidden="true">📍</span> Abrir no Google Maps
+          </a>
+          <a class="btn btn-secundario" target="_blank" rel="noopener noreferrer" href="https://wa.me/5541998210038">
+            <svg class="icon-social icon-whatsapp" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.3-.1-.4.1-.1.2-.6.8-.7 1-.1.1-.2.1-.4.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.1-1.4-1.2-1.6-.1-.2 0-.3.1-.4l.4-.5.1-.2a.4.4 0 0 0 0-.3c0-.1-.4-1.2-.6-1.6-.2-.4-.3-.3-.4-.3h-.4a.8.8 0 0 0-.6.3c-.2.2-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.9 3.4 2.3.9 2.3.6 2.7.5.4 0 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0 0-.2-.1-.4-.2Z"></path>
+            </svg>
+            Falar no WhatsApp
+          </a>
+          <a class="btn btn-secundario" target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/groups/1697505067197102?locale=pt_BR">
+            <svg class="icon-social icon-facebook" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"></path>
+            </svg>
+            Grupo no Facebook
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-grid">
+      <div>
+        <p><strong>AAPP Associação dos Artesãos de Pontal do Paraná</strong></p>
+        <p>CNPJ: 02.597.008/0001-02</p>
+        <p>Desde 1997</p>
+        <p>Rua Siri, nº 749, Balneário Shangri-la, Pontal do Paraná, PR</p>
+      </div>
+      <div>
+        <p>Site desenvolvido em ação de extensão.</p>
+        <a href="#topo">Voltar ao topo</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="voltar-topo" class="voltar-topo" type="button" aria-label="Voltar ao topo">↑</button>
+  <a
+    class="whatsapp-fixo"
+    href="https://wa.me/5541998210038"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar no WhatsApp"
+    title="WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.4-.7-1.6-.8-.2-.1-.3-.1-.4.1-.1.2-.6.8-.7 1-.1.1-.2.1-.4.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.1-1.4-1.2-1.6-.1-.2 0-.3.1-.4l.4-.5.1-.2a.4.4 0 0 0 0-.3c0-.1-.4-1.2-.6-1.6-.2-.4-.3-.3-.4-.3h-.4a.8.8 0 0 0-.6.3c-.2.2-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.9 3.4 2.3.9 2.3.6 2.7.5.4 0 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2 0 0-.2-.1-.4-.2Z"></path>
+    </svg>
+  </a>
+  <a
+    class="facebook-fixo"
+    href="https://www.facebook.com/groups/1697505067197102?locale=pt_BR"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Abrir Facebook da AAPP"
+    title="Facebook"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"></path>
+    </svg>
+  </a>
+
+  <dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-titulo">
+    <div class="lightbox-conteudo">
+      <h2 id="lightbox-titulo" class="sr-only">Visualização da foto</h2>
+      <div class="lightbox-topo">
+        <p id="lightbox-contador" class="lightbox-contador" aria-live="polite"></p>
+        <button id="fechar-lightbox" class="lightbox-fechar" type="button" aria-label="Fechar visualização">×</button>
+      </div>
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="">
+        <button id="lightbox-anterior" class="lightbox-nav lightbox-nav-anterior" type="button" aria-label="Foto anterior">&lt;</button>
+        <button id="lightbox-proxima" class="lightbox-nav lightbox-nav-proxima" type="button" aria-label="Próxima foto">&gt;</button>
+      </div>
+      <div class="lightbox-rodape">
+        <p id="lightbox-subtitulo" class="lightbox-subtitulo"></p>
+        <p id="lightbox-legenda" class="lightbox-legenda"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="memoria-modal" class="memoria-modal" aria-labelledby="titulo-memoria">
+    <div class="memoria-painel">
+      <div class="memoria-topo-modal">
+        <h2 id="titulo-memoria">Jogo da Memória</h2>
+        <button id="fechar-memoria" class="memoria-fechar" type="button" aria-label="Fechar jogo">Fechar</button>
+      </div>
+      <p class="texto-intro">Encontre os pares e conheça registros da AAPP.</p>
+
+      <div class="memoria-status" role="status" aria-live="polite">
+        <p><strong>Tempo:</strong> <span id="memoria-tempo">00:00</span></p>
+        <p><strong>Tentativas:</strong> <span id="memoria-tentativas">0</span></p>
+        <p><strong>Recorde:</strong> <span id="memoria-recorde">Sem recorde</span></p>
+      </div>
+
+      <div class="memoria-controles">
+        <button id="memoria-iniciar" class="btn" type="button">Iniciar</button>
+        <button id="memoria-embaralhar" class="btn btn-secundario" type="button">Embaralhar</button>
+      </div>
+
+      <p class="memoria-dica">Use Tab e Enter para virar as cartas.</p>
+      <p id="memoria-anuncios" class="sr-only" aria-live="polite"></p>
+
+      <div id="memoria-tabuleiro" class="memoria-grid" aria-label="Tabuleiro do jogo da memória"></div>
+    </div>
+  </dialog>
+
+  <dialog id="memoria-resultado-modal" class="memoria-modal" aria-labelledby="memoria-modal-titulo">
+    <div class="memoria-modal-conteudo" role="document">
+      <button id="memoria-modal-fechar" class="memoria-modal-fechar" type="button" aria-label="Fechar resultado">×</button>
+      <h3 id="memoria-modal-titulo">Parabéns, você concluiu!</h3>
+      <p id="memoria-modal-resumo"></p>
+      <div class="memoria-modal-acoes">
+        <button id="memoria-jogar-novamente" class="btn" type="button">Jogar novamente</button>
+        <button id="memoria-copiar-resultado" class="btn btn-secundario" type="button">Copiar resultado</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="a11y-dialog" class="a11y-dialog" aria-labelledby="a11y-titulo">
+    <div class="a11y-painel">
+      <div class="a11y-topo">
+        <h2 id="a11y-titulo">Painel de acessibilidade</h2>
+        <button id="a11y-fechar" class="a11y-fechar" type="button" aria-label="Fechar painel">×</button>
+      </div>
+      <p class="texto-intro">Ajuste a leitura e a visualização do site conforme sua preferência.</p>
+
+      <div class="a11y-opcoes" role="group" aria-label="Opções de acessibilidade">
+        <label class="a11y-item" for="a11y-contraste">
+          <span class="a11y-item-texto">
+            <strong>Alto contraste</strong>
+            <small>Aumenta contraste de texto, bordas e controles.</small>
+          </span>
+          <input id="a11y-contraste" type="checkbox">
+        </label>
+
+        <label class="a11y-item" for="a11y-texto">
+          <span class="a11y-item-texto">
+            <strong>Texto maior</strong>
+            <small>Amplia a tipografia para leitura mais confortável.</small>
+          </span>
+          <input id="a11y-texto" type="checkbox">
+        </label>
+
+        <label class="a11y-item" for="a11y-espacamento">
+          <span class="a11y-item-texto">
+            <strong>Espaçamento de leitura</strong>
+            <small>Aumenta entrelinhas e espaçamento entre letras.</small>
+          </span>
+          <input id="a11y-espacamento" type="checkbox">
+        </label>
+
+        <label class="a11y-item" for="a11y-links">
+          <span class="a11y-item-texto">
+            <strong>Destaque de links</strong>
+            <small>Realça links com sublinhado mais visível.</small>
+          </span>
+          <input id="a11y-links" type="checkbox">
+        </label>
+
+        <label class="a11y-item" for="a11y-movimento">
+          <span class="a11y-item-texto">
+            <strong>Reduzir movimento</strong>
+            <small>Minimiza animações e efeitos de transição.</small>
+          </span>
+          <input id="a11y-movimento" type="checkbox">
+        </label>
+      </div>
+
+      <div class="a11y-acoes">
+        <button id="a11y-resetar" class="btn btn-secundario" type="button">Restaurar padrão</button>
+      </div>
+    </div>
+  </dialog>
+
+</body>
+</html>
