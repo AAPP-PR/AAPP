@@ -74,11 +74,3 @@ Se a imagem falhar, o card exibe automaticamente `Foto em breve`.
 ## Execução local
 
 Abra `index.html` diretamente no navegador.
-
-## Publicação (GitHub Pages)
-
-1. Envie esta pasta para um repositório no GitHub.
-2. No repositório, vá em `Settings` > `Pages`.
-3. Em `Build and deployment`, selecione `Deploy from a branch`.
-4. Escolha a branch `main` e pasta `/ (root)`.
-5. Salve e aguarde o link público.
